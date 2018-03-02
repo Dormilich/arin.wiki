@@ -37,7 +37,7 @@ Throws a `ValidationException` if the (transformed) input is not a string or doe
 `ReadOnly` and `Generated` elements will throw a `ValidationException` if you try to modify them.
 
 ```php
-Element public function Element::setValue ( $value )
+Element public function Element::setValue ( mixed $value )
 ```
 
 ## apply
@@ -61,5 +61,5 @@ Element public function Element::test ( callable $fn )
 The validator receives the value to test and must return a boolean:
 
 ```php
-boolean function $fn ( $value )
+boolean function $fn ( mixed $value )
 ```
