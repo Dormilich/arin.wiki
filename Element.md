@@ -55,11 +55,11 @@ Element public function Element::apply ( DataTransformerInterface $transformer )
 Set a new validator. The default validator is `is_string`.
 
 ```php
-Element public function Element::test( callable $fn )
+Element public function Element::test ( callable $fn )
 ```
 
 The validator receives the value to test and must return a boolean:
 
 ```php
-boolean function $fn( $value )
+boolean function $fn ( $value )
 ```
