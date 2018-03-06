@@ -48,6 +48,8 @@ example for automatic value transformation:
 $net['net'] = new Network('192.168.2.0/27');
 ```
 
+When passing a text block to a `Multiline` element, the text is automatically split at each line break.
+
 ## addValue
 
 Appends a new element to the group. Input values have the same constraints as explained for `setValue()`.
