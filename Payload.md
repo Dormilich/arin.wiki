@@ -112,6 +112,7 @@ string public function Payload::getHandle ()
 This method is only defined for the following payloads (i.e. the top-level payloads):
 - Customer
 - Delegation
+- Message
 - Net
 - Org
 - Poc
