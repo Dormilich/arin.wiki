@@ -192,12 +192,12 @@ Note: the underlying values for `algorithm` & `type` are integers, but they are 
 | attribute name | attribute class | value type | validated |
 | --- |:---:|:---:|:---:|
 | version | Element | integer | ✓ |
-| signed | Element | date | |
+| signed | Element | date | ✓ |
 | name | Element | string | |
-| asn | Element | string | |
-| start | Element | date | |
-| end | Element | date | |
-| prefix | Group | `RoaPrefix` |
+| asn | Element | string | ✓ |
+| start | Element | date | ✓ |
+| end | Element | date | ✓ |
+| prefix | Group | `RoaPrefix` | |
 
 Note: The underlying value for `asn` is an integer.
 
