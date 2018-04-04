@@ -1,6 +1,6 @@
 # Common methods of the `Group` class
 
-`Group`s represent a list of XML nodes. A related object is the `Multiline` element, which represents a list of string values.
+`Group`s represent a list of XML nodes. A related object is the `MultiLine` element, which represents a list of string values.
 
 ## Interfaces
 - ArrayAccess
@@ -48,7 +48,7 @@ example for automatic value transformation:
 $net['net'] = new Network('192.168.2.0/27');
 ```
 
-When passing a text block to a `Multiline` element, the text is automatically split at each line break.
+When passing a text block to a `MultiLine` element, the text is automatically split at each line break.
 
 ## addValue
 
