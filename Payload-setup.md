@@ -152,7 +152,7 @@ Note: the underlying values for `algorithm` & `type` are integers, but they are 
 
 | attribute name | attribute class | value type | validated |
 | --- |:---:|:---:|:---:|
-| id | Generated | integer | |
+| id | Generated | integer<sup>[1](#note-1)</sup> | |
 | created | Generated | date | |
 | subject | Element | string | |
 | text | MultiLine | | |
@@ -163,7 +163,7 @@ Note: the underlying values for `algorithm` & `type` are integers, but they are 
 
 | attribute name | attribute class | value type | validated |
 | --- |:---:|:---:|:---:|
-| id | Generated | integer | |
+| id | Generated | integer<sup>[1](#note-1)</sup> | |
 | references | Group | `AttachmentReference` | |
 
 ### Attachment
@@ -177,7 +177,7 @@ Note: the underlying values for `algorithm` & `type` are integers, but they are 
 
 | attribute name | attribute class | value type | validated |
 | --- |:---:|:---:|:---:|
-| id | Generated | integer | |
+| id | Generated | integer<sup>[1](#note-1)</sup> | |
 | filename | Generated | string | |
 
 ## Roa
@@ -208,5 +208,6 @@ Note: The underlying value for `asn` is an integer.
 | cidr | Element | string | ✓ |
 | maxLength | Element | integer | ✓ |
 
+***
 
-
+1. <a name="note-1"></a> The ID appears to be an integer, but there is no reliable source for that assumption so no conversion to an actual integer is done, i.e. the returned type is a numeric string.
