@@ -109,7 +109,7 @@ Returns the primary key of a `Payload` that has been created in the ARIN databas
 string public function Payload::getHandle ()
 ```
 
-This method is only defined for the following payloads (i.e. the top-level payloads):
+This method is defined for the following payloads:
 - Customer
 - Delegation
 - Message
@@ -117,3 +117,6 @@ This method is only defined for the following payloads (i.e. the top-level paylo
 - Org
 - Poc
 - Ticket
+  * Message
+  * MessageReference
+  * AttachmentReference
