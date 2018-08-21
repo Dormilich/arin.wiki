@@ -5,6 +5,7 @@
 ## Interfaces
 - ArrayAccess
   * also has reverse indexing, i.e. `$group[-1]` gets the last item
+  * allows object handle lookup (if the group members have a handle to look up, only relevant in tickets)
 - Countable
 - Iterator
 - JsonSerializable
