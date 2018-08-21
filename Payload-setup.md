@@ -137,7 +137,7 @@ Note: the underlying values for `algorithm` & `type` are integers, but they are 
 | --- |:---:|:---:|:---:|
 | messages | Group | `Message` |
 | references | Group | `MessageReference` |
-| ticketNo | Generated | string | |
+| id | Generated | string | |
 | shared | Element | boolean | |
 | org | Element | handle | |
 | created | Generated | date | |
