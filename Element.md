@@ -30,6 +30,8 @@ This method will return the value according to the defined reverse transformatio
 string public function Element::getValue ()
 ```
 
+Note: if you want to access the XML value (without transformation), stringify the element (`$xmlValue = (string) $element;`)
+
 ## setValue
 
 Set the value of the element.
